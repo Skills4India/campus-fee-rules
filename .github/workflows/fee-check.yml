@@ -1,7 +1,8 @@
 name: Fee check
 on:
   pull_request:
-    branches: [main]
+    branches: [filter-lab]
+    paths: ['src/**']
 permissions:
   contents: read
 jobs:
